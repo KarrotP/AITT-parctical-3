@@ -1,0 +1,5 @@
+/Users/dct520/Documents/GitHub/AITT-parctical-3/.utmp/RelWithDebInfo/6o1nz25f/armeabi-v7a/CMakeFiles/edit_cache.dir
+/Users/dct520/Documents/GitHub/AITT-parctical-3/.utmp/RelWithDebInfo/6o1nz25f/armeabi-v7a/CMakeFiles/rebuild_cache.dir
+/Users/dct520/Documents/GitHub/AITT-parctical-3/.utmp/RelWithDebInfo/6o1nz25f/armeabi-v7a/FramePacing/CMakeFiles/swappywrapper.dir
+/Users/dct520/Documents/GitHub/AITT-parctical-3/.utmp/RelWithDebInfo/6o1nz25f/armeabi-v7a/FramePacing/CMakeFiles/edit_cache.dir
+/Users/dct520/Documents/GitHub/AITT-parctical-3/.utmp/RelWithDebInfo/6o1nz25f/armeabi-v7a/FramePacing/CMakeFiles/rebuild_cache.dir
